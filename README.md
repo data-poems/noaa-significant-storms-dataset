@@ -78,6 +78,12 @@ This dataset keeps 1.2% of NOAA's storm events database: the events that meet at
 
 Events meeting any one criterion are included. No hurricane records came through the filter: the file has one tropical storm and no hurricanes.
 
+## Coverage and Reproducibility
+
+The retained records run from January 3, 1950, through October 30, 2025. These are event dates, not extraction dates; 2025 is a partial year. The file first appeared in this repository on February 14, 2026.
+
+The source is the [NOAA Storm Events Database](https://www.ncei.noaa.gov/stormevents/). The table above records the documented selection criteria, but the extraction date, exact upstream filenames or versions, and preparation script are not recorded in this repository. I cannot reproduce the selection from the retained files or verify the tornado-rating threshold because F/EF ratings were not retained.
+
 ## Record Structure
 
 ```json
@@ -139,6 +145,8 @@ fatal = df[df['fatalities'].astype(int) > 0]
 ## Source & License
 
 Public domain (U.S. government work). Data from the NOAA National Centers for Environmental Information (NCEI).
+
+This dataset is released under CC0 1.0; see [LICENSE.md](LICENSE.md).
 
 ## Distribution
 
