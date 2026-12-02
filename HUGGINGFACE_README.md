@@ -8,7 +8,6 @@ tags:
   - weather
   - storms
   - tornadoes
-  - hurricanes
   - natural-disasters
   - noaa
   - geospatial
@@ -17,14 +16,14 @@ tags:
   - meteorology
 pretty_name: NOAA Significant US Storms (1950-2025)
 size_categories:
-  - 1K<n<10K
+  - 10K<n<100K
 ---
 
 # NOAA Significant US Storms (1950-2025)
 
-14,770 major tornadoes, hurricanes, and fatal weather events (1950-2025)
+14,770 significant weather events from January 3, 1950, through October 30, 2025.
 
-Curated subset of NOAA Storm Events database - 98.8% reduction from 1.23 million records to focus on significant events: F3/EF3+ tornadoes, Category 3+ hurricanes, fatal events, and storms with $1M+ damage.
+This subset of the NOAA Storm Events Database includes tornadoes, fatal events, and storms with $1M+ property damage. It contains no hurricanes and one tropical storm. Tornado F/EF ratings are not retained in the file. See the repository README for the documented filtering criteria and reproducibility limits.
 
 ## Dataset Structure
 
@@ -40,7 +39,7 @@ dataset = load_dataset("lukeslp/noaa-significant-storms")
 
 # Or load from local files
 import json
-with open('data.json') as f:
+with open('noaa_significant_storms.json') as f:
     data = json.load(f)
 ```
 
@@ -58,15 +57,8 @@ with open('data.json') as f:
 
 ## Distribution
 
-- **GitHub**: [lukeslp/noaa-significant-storms](https://github.com/lukeslp/noaa-significant-storms)
+- **GitHub**: [data-poems/noaa-significant-storms-dataset](https://github.com/data-poems/noaa-significant-storms-dataset)
 - **Kaggle**: [lucassteuber/noaa-significant-us-storms](https://www.kaggle.com/datasets/lucassteuber/noaa-significant-us-storms)
-
-## Author
-
-**Luke Steuber**
-- Website: [lukesteuber.com](https://lukesteuber.com)
-- Bluesky: [@lukesteuber.com](https://bsky.app/profile/lukesteuber.com)
-- Email: luke@lukesteuber.com
 
 ## License
 
